@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>APJ Abdul Kalam Technological University - Login</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <div class="left-panel">
+            <div class="logo">
+                <img src="ktu-logo.png" alt="KTU Logo" class="logo-img">
+                <h1>APJ Abdul Kalam Technological University</h1>
+                <p>e-Governance Portal</p>
+            </div>
+            <div class="features">
+                <div class="feature" onclick="redirectToPortal('institution')">
+                    <h3>Institution Portal</h3>
+                    <p>Manage affiliation, student registration, and academic activities.</p>
+                </div>
+                <div class="feature" onclick="redirectToPortal('student')">
+                    <h3>Student Portal</h3>
+                    <p>Access personalized information, marks, and academic details.</p>
+                </div>
+                <div class="feature" onclick="redirectToPortal('university')">
+                    <h3>University Portal</h3>
+                    <p>Administrative tools for managing curriculum and operations.</p>
+                </div>
+            </div>
+        </div>
+        <div class="right-panel">
+            <div class="login-form">
+                <h2>Sign In</h2>
+                <form id="loginForm">
+                    <div class="input-group">
+                        <input type="text" id="username" placeholder=" " required>
+                        <label for="username">Username</label>
+                        <i class="fas fa-user"></i>
+                    </div>
+                    <div class="input-group">
+                        <input type="password" id="password" placeholder=" " required>
+                        <label for="password">Password</label>
+                        <i class="fas fa-lock"></i>
+                    </div>
+                    <div class="role-selection">
+                        <label>Select Role:</label>
+                        <select id="role">
+                            <option value="student">Student</option>
+                            <option value="institution">Institution</option>
+                            <option value="university">University</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="login-btn">Login</button>
+                    <a href="#" class="forgot-password">Forgot Password?</a>
+                </form>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
